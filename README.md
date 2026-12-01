@@ -215,7 +215,7 @@ It combines KPI reporting, categorical analysis, time-based analysis, geographic
 
 ## 👨‍💻 Author
 
-**Rohan**
+**Aditya Kakade**
 
 ### Project Type
 
